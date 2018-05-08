@@ -1,1 +1,1 @@
-`docker compose`
+From the root of this repository, run `docker-compose run app`. 
