@@ -18,7 +18,7 @@ $ docker-compose up app
 Now access a terminal (in another session)
 
 ```sh
-$ docker exec app /bin/bash
+$ docker exec -it app /bin/bash # -it options give an [i]nteractive [t]ty
 ```
 ## Troubleshooting
 
