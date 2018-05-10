@@ -12,7 +12,7 @@ $ docker-compose build app
 
 Now to run the instance
 ```sh
-$ docker-compose up vatican_exhibits_app
+$ docker-compose up app
 ```
 
 Now access a terminal (in another session)
