@@ -32,3 +32,9 @@ Then you likely need to clean up your docker space.
 ```sh
 $ docker rm $(docker ps -qa)
 ```
+
+Pruning can also free up space
+
+```sh
+$ docker system prune
+```
