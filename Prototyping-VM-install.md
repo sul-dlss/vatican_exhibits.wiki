@@ -1,16 +1,23 @@
+## To (re)build the box
+
+```sh
+$ docker-compose build app
+```
+
+## Running the instance
+
+### with just console access
 From project root directory.
 
 ```sh
 docker-compose run app
 ```
 
-## To rebuild the box
+You can then log in as `root` (password: `root`), or the application user `centos` (password: `centos`).
 
-```sh
-$ docker-compose build app
-```
+### with the full system / port forwarding to the host / etc 
 
-Now to run the instance
+Launch the instance:
 ```sh
 $ docker-compose up app
 ```
@@ -25,6 +32,8 @@ Run the "first run" bash script
 ```sh
 [root@b5166da09199 /]# /app/first-run.sh
 ```
+
+You can then access the application at http://localhost:8080/ (from your docker host) or http://localhost:80 (from within the docker container).
 
 ## Troubleshooting
 
