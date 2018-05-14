@@ -20,6 +20,12 @@ Now access a terminal (in another session)
 ```sh
 $ docker exec -it app /bin/bash # -it options give an [i]nteractive [t]ty
 ```
+Run the "first run" bash script
+
+```sh
+[root@b5166da09199 /]# /app/first-run.sh
+```
+
 ## Troubleshooting
 
 If you get an error like:
