@@ -1,14 +1,30 @@
 This document makes the following assumptions:
  - You (the installer) has root access to the machine
- - There is a non-root user that will run the application using Passenger
+ - There is a non-root user that will run the application using Passenger (`centos`)
 
 ## Get ready for installation
-All system packages should be up to date. The following `yum` packages should be installed:
+All system packages should be up to date. Install required packages:
 
-```sh
-$ yum install -y epel-release yum-utils java-1.8.0-openjdk-headless initscripts
-$ yum-config-manager --enable epel
-```
+Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/000-system-setup.sh
 
-## Spotlight Dependencies
+## Install RVM (Ruby Version Manager)
 
+Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/001-install-rvm.sh
+
+## Download Solr
+
+Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/009-download-solr.sh
+
+## Install additional dependencies and setup services
+
+Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/010-install_dependencies.sh
+
+## Install application dependencies
+
+Do not run as root. Run as application user. In our scripts, the application user is `centos`
+
+https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/100-install_app_dependencies.sh
+
+This is it! You should have all of the needed dependencies installed.
+
+For the first run of the application, run the following (as root): https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/first-run.sh
