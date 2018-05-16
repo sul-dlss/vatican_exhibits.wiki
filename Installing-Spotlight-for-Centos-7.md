@@ -25,6 +25,8 @@ Do not run as root. Run as application user. In our scripts, the application use
 
 https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/100-install_app_dependencies.sh
 
-This is it! You should have all of the needed dependencies installed.
+This is it! You should have all of the needed dependencies installed. 
+
+Next reboot so that the services you created are restarted.
 
 For the first run of the application, run the following (as root): https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/first-run.sh
