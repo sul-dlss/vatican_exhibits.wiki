@@ -29,7 +29,11 @@ https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/100-instal
 
 This is it! You should have all of the needed dependencies installed. 
 
+## Reboot to start services
 Next reboot so that the services you created are restarted.
+```sh
+$ shutdown -r now
+```
 
 For the first run of the application, run the following (as root): https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/first-run.sh
 
