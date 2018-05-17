@@ -2,6 +2,8 @@ This document makes the following assumptions:
  - You (the installer) has root access to the machine
  - There is a non-root user that will run the application using Passenger (`centos`)
 
+This installation process has been automated and tested using [Docker](https://www.docker.com/) and the provided [Dockerfile](https://github.com/sul-dlss/vatican_exhibits/blob/master/Dockerfile)
+
 ## Get ready for installation
 All system packages should be up to date. Install required packages:
 
