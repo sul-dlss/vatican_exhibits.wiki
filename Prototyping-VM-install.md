@@ -21,12 +21,10 @@ Launch the instance:
 ```sh
 $ docker-compose up app
 ```
-Take note of the container name (e.g. `vatican_exhibits_app_1`)
-
 Now access a terminal (in another session)
 
 ```sh
-$ docker exec -it CONTAINER_NAME /bin/bash # -it options give an [i]nteractive [t]ty
+$ docker-compose exec app /bin/bash
 ```
 Run the "first run" bash script
 
