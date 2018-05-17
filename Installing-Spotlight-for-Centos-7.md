@@ -30,3 +30,10 @@ This is it! You should have all of the needed dependencies installed.
 Next reboot so that the services you created are restarted.
 
 For the first run of the application, run the following (as root): https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/first-run.sh
+
+### Additional things
+
+You may need to make some changes to the selinux setup. We have experienced needing to modify httpd_sys_content_t with:
+```
+$ sudo chcon -R -h -t httpd_sys_content_t /srv/app
+```
