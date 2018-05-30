@@ -19,6 +19,8 @@ Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-set
 
 ## Install additional dependencies and setup services
 
+Copy https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/sidekiq.service to `/usr/lib/systemd/system/sidekiq.service`
+
 Run as root: https://github.com/sul-dlss/vatican_exhibits/blob/master/system-setup/010-install_dependencies.sh
 
 ## Install application dependencies
