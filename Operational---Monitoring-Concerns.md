@@ -33,3 +33,4 @@ Therefore, we recommend several approaches for providing reliable service to end
 
 As use of the system increases, it is recommended to setup automatic log rotation as these log files will grow quite large. Logs recommended to rotate include:
  - `/srv/app/shared/log/production.log`
+ - `/srv/app/shared/log/sidekiq.log`
