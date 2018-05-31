@@ -28,3 +28,8 @@ Therefore, we recommend several approaches for providing reliable service to end
 - Moving the single-node Solr instance to a multi-node Solr cloud service
 - Running up multiple copies of the Rails application server behind a load-balancer configured to run health-checks against the `/status` or `/status/all` endpoints. These application services should be configured to use the external mariadb and solr services. They will also need a shared filesystem for the `/srv/app/shared/public/uploads` directory, or need additional configuration to point the applications at a cloud-hosted filesystem (e.g. AWS S3 service). 
 - Creating independent background worker machines, to ensure that large indexing jobs don't have a performance impact on other application services.
+
+# Log Rotation
+
+As use of the system increases, it is recommended to setup automatic log rotation as these log files will grow quite large. Logs recommended to rotate include:
+ - `/srv/app/shared/log/production.log`
