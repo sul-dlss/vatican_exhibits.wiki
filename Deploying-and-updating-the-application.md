@@ -26,4 +26,5 @@ Deploy the application
 ```sh
 $ bundle exec cap vatican deploy
 ```
+You will be prompted for your username, the server name, and the port to use.
 
