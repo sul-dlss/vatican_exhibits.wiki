@@ -10,3 +10,20 @@ Recommend installing Ruby with either RVM or rbenv. The instructions here: https
 ```sh
 $ git clone https://github.com/sul-dlss/vatican_exhibits.git
 ```
+
+Next, change into the `vatican_exhibits` directory:
+```sh
+$ cd vatican_exhibits
+```
+
+## Deploying the application
+Make sure you have the latest changes from `master`
+```sh
+$ git pull origin master
+```
+
+Deploy the application
+```sh
+$ bundle exec cap vatican deploy
+```
+
