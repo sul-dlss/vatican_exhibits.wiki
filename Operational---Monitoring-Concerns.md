@@ -1,6 +1,6 @@
 # Service monitoring
 
-The application has a `/status` endpoint that should be monitored to ensure the application is running. There is also a `/status/all` endpoint to make sure the service dependencies of the application (e.g. the database, background job queue, etc) are running. In both cases, the monitoring should check that the page returns a `200 OK` status code.
+The spotlight application runs under the Apache on port 80. It has a `/status` endpoint that can be monitored to ensure the application is running (e.g. by requesting http://host-name.example.com/status). There is also a `/status/all` endpoint to make sure the service dependencies of the application (e.g. the database, background job queue, etc) are running. In both cases, the monitoring should check that the page returns a `200 OK` status code.
 
 The service dependencies can also be independently monitored:
 
