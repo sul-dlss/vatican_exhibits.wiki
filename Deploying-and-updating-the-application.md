@@ -28,3 +28,6 @@ $ bundle exec cap vatican deploy
 ```
 You will be prompted for your username, the server name, and the port to use.
 
+## Updating Solr
+
+If the solr configuration in the `./solr/config` directory have changes, they also need to be synchronized with the solr service. Copy the files from `./solr/config` to the solr data directory (`/opt/solr/server/solr/blacklight-core/conf`, by default), copy the `/opt/solr/server/solr/blacklight-core/conf/schema.xml` file to `/opt/solr/server/solr/blacklight-core/conf/managed-schema`, and restart the `solr` service.
