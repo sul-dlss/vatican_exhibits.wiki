@@ -26,7 +26,7 @@ Deploy the application
 ```sh
 $ bundle exec cap vatican deploy
 ```
-You will be prompted for your username, the server name, and the port to use.
+You will be prompted for your username, the server name, and the port to use. ** Make sure that you are deploying as the application user `centos`. It may be necessary to use an ssh key rather than a password based login**
 
 ## Updating Solr
 
