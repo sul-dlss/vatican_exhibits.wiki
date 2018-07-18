@@ -31,3 +31,17 @@ You will be prompted for your username, the server name, and the port to use. **
 ## Updating Solr
 
 If the solr configuration in the `./solr/config` directory have changes, they also need to be synchronized with the solr service. Copy the files from `./solr/config` to the solr data directory (`/opt/solr/server/solr/blacklight-core/conf`, by default), copy the `/opt/solr/server/solr/blacklight-core/conf/schema.xml` file to `/opt/solr/server/solr/blacklight-core/conf/managed-schema`, and restart the `solr` service.
+
+## Configuring the Application
+
+There are some server specific settings you will want to update. One to call out are the "email" settings used by the application to notify users. To update these, create or modify the file at `/srv/app/shared/config/settings/production.yml`.
+
+```yaml
+action_mailer:
+  default_options:
+    from: "example-team@example.com"
+  default_url_options:
+    host: "example.com"
+```
+
+Note that `default_url_options` is the user facing hostname for the application.
