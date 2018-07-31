@@ -47,3 +47,11 @@ action_mailer:
 Note that `default_url_options` is the user facing hostname for the application.
 
 Other settings included here include the api key used by annotation clients.
+
+## Clearing application cache
+If manifests update, the application's cache will need to be cleared.
+
+```sh
+# From /srv/app/current as centos user
+bundle exec rake tmp:cache:clear
+```
