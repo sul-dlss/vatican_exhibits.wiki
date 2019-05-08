@@ -1,3 +1,5 @@
+Make sure you are first the application user, `centos` in many cases
+
 cd to current directory:
 ```sh
 $ cd /src/app/current
