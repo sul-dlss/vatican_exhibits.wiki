@@ -10,3 +10,8 @@ Example: https://github.com/sul-dlss/vatican_exhibits/blob/master/config/deploy.
 
 This means that the robots.txt file can be updated by editing: `/srv/app/shared/public/robots.txt`
 
+## Making changes on the server
+We discourage making code changes live on the server. Instead, we recommend the following practice:
+ - Checkout a branch of the git repository locally
+ - Push that branch to the GitHub remote
+ - Deploy that branch with your custom changes
